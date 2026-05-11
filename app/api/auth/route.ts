@@ -4,7 +4,8 @@ const auth = betterAuth({
   emailAndPassword: {
     enabled: true,
   },
-  secret: "super-secret-key",
+  // CHANGE THIS LINE:
+  secret: process.env.BETTER_AUTH_SECRET, 
 });
 
 export const GET = auth.handler;
